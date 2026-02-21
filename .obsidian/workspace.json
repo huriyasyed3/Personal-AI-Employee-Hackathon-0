@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "c836fc5f8841167b",
+    "type": "split",
+    "children": [
+      {
+        "id": "0cc556b43f7e8887",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed9ca0774315e4d4",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "17f3599a9c3a3ee3",
+    "type": "split",
+    "children": [
+      {
+        "id": "6fc019bf1738faee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c19f8d207993740",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0d904a19fed7d5cb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b77d2e38eda68e3e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "efe1106d7ad16571",
+    "type": "split",
+    "children": [
+      {
+        "id": "5fa54762a77fff34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e494886d79a6c698",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Needs_Action/FILE_Untitled.md.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for FILE_Untitled.md"
+            }
+          },
+          {
+            "id": "5c5ac1dc7944ae2e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Needs_Action/FILE_Untitled.md.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from FILE_Untitled.md"
+            }
+          },
+          {
+            "id": "6ef161abaecd729d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "45e0061ca85327af",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "da3f3e871cbc9873",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Needs_Action/FILE_Untitled.md.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of FILE_Untitled.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ed9ca0774315e4d4",
+  "lastOpenFiles": [
+    "gitignore",
+    "Needs_Action/FILE_git-ignore.md",
+    "git-ignore",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260221_070021.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260221_070021.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260221_064646.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260221_064646.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260221_062316.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260221_062316.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_213921.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_213921.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_205259.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_205259.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_200909.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_200909.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_200313.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_200313.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_195640.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_195640.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_193503.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_193503.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_192954.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_192954.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_192441.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_192441.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_test.txt_20260220_154941.md",
+    "Pending_Approval/APPROVAL_Plan_FILE_gold_ready_test.txt_20260220_154941.md",
+    "gold_ready_test.txt",
+    "test.txt",
+    "auto_fix_test.txt",
+    "approval_flow_test.txt",
+    "fix_again.txt",
+    "test-file.txt",
+    "clean_test.txt",
+    "test_approval.txt",
+    "token.json"
+  ]
+}

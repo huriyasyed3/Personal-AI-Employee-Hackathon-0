@@ -1,0 +1,13 @@
+---
+type: approval_request
+plan_file: Plan_FILE_test.txt.md
+reason: Plan requires human review (as per Claude)
+created: 2026-02-20 20:03:13
+status: pending
+---
+Review the plan: Plans/Plan_FILE_test.txt.md
+
+To approve: Move this file to ../Approved/
+To reject: Move to ../Rejected/
+
+Once moved, the system can proceed with next steps (future MCP integration).
